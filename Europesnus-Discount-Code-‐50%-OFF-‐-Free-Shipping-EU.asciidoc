@@ -1,0 +1,36 @@
+# Europesnus Discount code & coupon
+
+Welcome to the official documentation and coupon guide for **Europesnus** on CouponBuz. 
+
+For the complete live directory listing, detailed offers, and direct saving options, please visit the official page directly at [Europesnus discount code![alt](url)](https://couponbuz.pro/coupons/europesnus/).
+
+## Active Verified Codes
+
+* **Code:** `KILLASNUS10`
+* **Discount:** Exclusive discount on your entire order.
+* **Store Link:** [Europesnus.com](https://europesnus.com/?ref=lrtwknyx)
+
+## How to Redeem
+
+1. Copy the code: `EUROPESNUS30`
+2. Head over to [Europesnus.se](https://europesnus.com/?ref=lrtwknyx).
+3. Apply the code at checkout to save.
+
+---
+
+### Quick Overview & Tracking
+
+* **Target URL:** https://couponbuz.pro/coupons/europesnus/
+* **Affiliate / Store URL:** https://europesnus.com/?ref=lrtwknyx
+* **Status:** Verified Active
+
+```html
+<!-- Google tag (gtag.js) Integration Reference -->
+<script async src="[https://www.googletagmanager.com/gtag/js?id=G-93D3GVK2DS](https://www.googletagmanager.com/gtag/js?id=G-93D3GVK2DS)"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-93D3GVK2DS');
+</script>
